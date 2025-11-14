@@ -5,7 +5,16 @@ from django.http import HttpResponse
 
 
 def manager_dashboard(request):
-    return render(request, 'manager_dashboard.html')
+    return render(request, 'Dashboard/manager_dashboard.html')
 
 def user_dashboard(request):
-    return render(request, 'User_dashboard.html')
+    return render(request, 'Dashboard/User_dashboard.html')
+
+
+def base(request):
+    context = {
+        'names': ['asif', 'rakib', 'huma'],
+        'age': 23,
+        'address':'meherpur'
+    }
+    return render(request, 'base.html',context)
