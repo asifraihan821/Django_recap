@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Task</title>
+</head>
+<body>
+    <div>
+        <ul>
+            {% comment %} {% for task in tasks %}
+                <li>{{task.project}}
+                    {% for emp in task.assigned_to.all %}
+                        <p>--{{emp.name}}</p>
+                    {% endfor %}
+                </li>
+            {% endfor %} {% endcomment %}
+            {% for task in tasks %}
+                <p>{{task.task.title}} <p>--{{task.priority}}</p></p>
+            {% endfor %}
+        </ul>
+    </div>
+</body>
+</html>
